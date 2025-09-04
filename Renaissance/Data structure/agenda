@@ -1,0 +1,26 @@
+@ ds intro
+@ inbulit ds in python
+@ arrays
+@ stack
+@ queue
+@ likedlist
+@ binary tree
+@ binary search tree
+@ graph
+@ hashing
+@ algorithmic analysis
+@ liner and binary search
+@ sorting
+@ divide and conquer
+@ greedy
+@ dynamic programming
+@what is ds?
+ ds are a way to storing data in an efficeint manner and access them when we are need.
+@ what are types of ds
+ -->built-in ds
+ -->user-defined ds
+ 1)built-in: list, dict, tuple, set
+ 2)user-defined: stack, Queue,tree,graph
+
+ #list:list are used to store data in order manner
+ 
